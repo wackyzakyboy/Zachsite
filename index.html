@@ -9,7 +9,7 @@
     </head>
     <body>
         <!-- START NAV -->
-        <nav class="navbar navbar-expand-md bg-dark navbar-dark sticky-md-top">
+        <nav class="navbar navbar-expand-md bg-dark navbar-dark sticky-md-top py-3">
             <img class="img-fluid img-thumbnail d-none d-md-block" src="Images/Img Template.png" alt="Site Logo" style="width: 100px; height: 75px; object-fit: cover; margin-left: auto;">
             <div class="container d-flex">
                 <!-- Navbar toggle when site is below md -->
@@ -30,7 +30,7 @@
                                 </li>
                                 <li class="nav-item dropdown-submenu"> <!-- Project Page expands sub-page categories to the right (Using custom class dropdown-submenu) -->
                                     <a href="projects_overview.html" class="nav-link" id="projectsExtension" role="button" aria-expanded="false">
-                                        Projects 
+                                        Projects
                                     </a>
                                     <ul class="dropdown-menu bg-dark navbar-dark" aria-labelledby="projectsExtension"> 
                                         <li class="nav-item">
@@ -59,54 +59,127 @@
                 </div>
             </div>
         </nav>
+        
         <!-- END NAV -->
-        <h1>Landing page</h1>
-        <h2>- General overview</h2>
-        <p>The first page anyone would see, this needs to hook in any type of potential clients to encourage them into exploring more.
-        <br>Exploration should be as intuitive // simple as possible, always something obvious to click to continue browsing.
-        <br>Never break a user's immersion</p>
-        <h3>Contents:</h3>
+        
+        <!-- Zack Overview -->
+        <section class="bg-dark text-light py-5 text-center text-md-start">
+            <div class="container">
+                <div class="d-md-flex align-items-center justify-content-around gap-5">
+                    <a href="projects_overview.html">
+                        <img class="d-none d-md-block border border-warning border-2 rounded-3" src="Images/Img Template.png" alt="A very flattering image of Zack"> 
+                    </a>
+                    <div>
+                        <h1>"Hey, I'm <span class="text-warning">Zack</span>"</h1>
+                        <h6 >"Great to meet ya Mate"</h6>
+                        <p class="lead my-4">I've been doing photography since I was 6 months old, my favorite lense is the ones in your eyes & I've never been to a trailer park before (but it's on my to-do list)!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+        <section class="bg-warning py-1"></section>
+
+        <!-- Project Taster -->
+        
+        <section class="bg-dark text-light py-5 text-center text-md-start">
+            <div class="container">
+                <div class="row align-items-center">
+                    <!-- 3 aligned carousels -->
+                    <div class="col-md py-2">
+                            <!-- carousel 1: professional photos -->
+                            <div id="professionalTaster" class="carousel slide carousel-fade border border-4 rounded-3" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <a href="projects_overview.html">
+                                        <img src="Images/Img Template.png" class="d-block w-100" alt="A professional Image of Zack's work">
+                                    </a>
+                                </div>
+                                <div class="carousel-item">
+                                    <a href="projects_overview.html">
+                                        <img src="Images/Img Template 2.png" class="d-block w-100" alt="A professional Image of Zack's work">
+                                    </a>
+                                </div>
+                                <div class="carousel-item">
+                                    <a href="projects_overview.html">
+                                        <img src="Images/Img Template 3.png" class="d-block w-100" alt="A professional Image of Zack's work">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md py-2">
+                        <!-- carousel 2: personal photos -->
+                        <div id="personalTaster" class="carousel slide carousel-fade border border-4 rounded-3" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <a href="projects_overview.html">
+                                        <img src="Images/Img Template 2.png" class="d-block w-100" alt="A personal Image of Zack's work">
+                                    </a>
+                                </div>
+                                <div class="carousel-item">
+                                    <a href="projects_overview.html">
+                                        <img src="Images/Img Template 3.png" class="d-block w-100" alt="A personal Image of Zack's work">
+                                    </a>
+                                </div>
+                                <div class="carousel-item">
+                                    <a href="projects_overview.html">
+                                        <img src="Images/Img Template.png" class="d-block w-100" alt="A personal Image of Zack's work">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md py-2">
+                        <!-- carousel 3: stylistic photos -->
+                        <div id="stylisticTaster" class="carousel slide carousel-fade border border-4 rounded-3" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <a href="projects_overview.html">
+                                        <img src="Images/Img Template 3.png" class="d-block w-100" alt="A stylistic Image of Zack's work">
+                                    </a>
+                                </div>
+                                <div class="carousel-item">
+                                    <a href="projects_overview.html">
+                                        <img src="Images/Img Template.png" class="d-block w-100" alt="A stylistic Image of Zack's work">
+                                    </a>
+                                </div>
+                                <div class="carousel-item">
+                                    <a href="projects_overview.html">
+                                        <img src="Images/Img Template 2.png" class="d-block w-100" alt="A stylistic Image of Zack's work">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Qualifications -->
+                <div class="container ">
+                    <div class="row justify-content-md-start">
+                        <div class="col col-lg-3 border border-2 border-secondary text-center">
+                            <h4 class="text-warning">Stuff I've done</h4>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col">
+                            1 of 3
+                        </div>
+                        <div class="col-md-auto">
+                            Variable width content
+                        </div>
+                        <div class="col col-lg-2">
+                            3 of 3
+                        </div>
+                    </div>
+                    <!-- col-{breakpoint}-auto -->
+                </div>
+            </div>
+        </section>
+
         <ul>
-            <li>Sticky Header:</li>
-            <ol>
-                <li>Site // Zack Logo</li>
-                <li>Burger menu to each page</li>
-                <ul>
-                    <li>Burger menu opens leftwards site navigation</li>
-                    <li>Basic page categories:</li>
-                    <ul>
-                        <li>Landing Page</li>
-                        <li>Projects Page &gt;</li>
-                        <ul>
-                            <li>(Subpage categories only show when above '&gt;' is clicked)</li>
-                            <li>Category 1</li>
-                            <li>Category 2</li>
-                            <li>Category 3</li>
-                            <li>etc</li>
-                        </ul>
-                        <li>About me</li>
-                        <li>Contact me</li>
-                    </ul>
-                </ul>
-                <li>Contact me btn (far right)</li>
-            </ol>
-            <br>
             <li>Landing page body:</li>
             <ol>
-                <li>Brief 'about me'</li>
-                <ul>
-                    <li>"Hey I'm Zack, great to meet ya"</li>
-                    <li>"Been doing photography since I was 6 months old"</li>
-                    <li>"I've got an interest in (a, b, c), but do photography for any specialization"</li>
-                    <li>Heading links to 'About Me' page</li>
-                </ul>
-                <li>Three different (cycling?) images of Zack's work</li>
-                <ul>
-                    <li>An image to show skill</li>
-                    <li>An image to show character</li>
-                    <li>An image to show class</li>
-                    <li>Images link to 'Projects_Overview' page</li>
-                </ul>
                 <li>Brief overview (cycling?) of qualifications</li>
                 <ul>
                     <li>Professional</li>
