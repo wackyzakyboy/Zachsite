@@ -1,7 +1,12 @@
 {
     "cSpell.words": [
+        "navfoot",
         "navmenu",
+        "zachsite",
         "Zacksite"
     ],
-    "editor.mouseWheelZoom": true
+    "editor.mouseWheelZoom": true,
+    "cSpell.ignoreWords": [
+        "zaching"
+    ]
 }
